@@ -47,7 +47,7 @@ $ sandman run 42 43 44 45
 
 ### [LayerBench](https://rafaelromao.github.io/layerbench/)
 
-**A layout analyzer that types the way the keyboard does.** Layout analyzers score a grid of letters. A ZMK keymap is not a grid of letters: it has one-shot and momentary layers, combos, adaptive and repeat keys, sticky shift and caps word, and each of them changes which physical keys a word actually costs. LayerBench simulates how a corpus is typed on the real keymap, then computes same-finger bigrams, scissors, rolls, redirects and effort on the resulting physical key stream. It runs entirely in the browser.
+**Keyboard layout analyzer for complex keymaps.** Layout analyzers score a grid of letters. A ZMK keymap is not a grid of letters: it has one-shot and momentary layers, combos, adaptive and repeat keys, sticky shift and caps word, and each of them changes which physical keys a word actually costs. LayerBench simulates how a corpus is typed on the real keymap, then computes same-finger bigrams, scissors, rolls, redirects and effort on the resulting physical key stream. It runs entirely in the browser.
 
 <p align="center">
   <a href="https://rafaelromao.github.io/layerbench/">
