@@ -51,10 +51,7 @@ $ sandman run 42 43 44 45
 
 <p align="center">
   <a href="https://rafaelromao.github.io/layerbench/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rafaelromao/layerbench/raw/HEAD/docs/site/assets/img/analyze-board-dark.png">
-      <img src="https://github.com/rafaelromao/layerbench/raw/HEAD/docs/site/assets/img/analyze-board-light.png" alt="LayerBench heatmap of a keymap layer" width="80%">
-    </picture>
+    <img src="https://raw.githubusercontent.com/rafaelromao/layerbench/main/apps/web/public/preview/default.png" alt="LayerBench behavior examples alongside the Ben Vallack Piano heatmap and layer navigator" width="80%">
   </a>
 </p>
 
